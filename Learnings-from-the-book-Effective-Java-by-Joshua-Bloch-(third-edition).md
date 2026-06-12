@@ -12,9 +12,11 @@
 
 ***
 
-`Now lets look at some of the features in detail for annotations`
-`-----------------------------
+```
+Now lets look at some of the features in detail for annotations
+-----------------------------
 1. No need for naming conventions like TestSomeMethodThatTests.. or SomeMethodThatTestsTest
 2. No need to worry if you apply it to the correct program element, for example in JUnit 3 you could not apply it at Class level
 3. No need to worry if you need to apply it only when a particular 'parameter' is sent, so now with annotations you can also specify 'parameters'
-------------------------------`
+------------------------------
+```
